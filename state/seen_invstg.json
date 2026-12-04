@@ -44,8 +44,8 @@
     "market": "코스닥",
     "type": "스팩 소멸합병",
     "apply_date": "2026-06-30",
-    "result_date": "",
-    "status": "청구서 접수"
+    "result_date": "2026-12-03",
+    "status": "심사 철회"
   },
   "20260130000216": {
     "name": "소노인터내셔널",
@@ -13524,6 +13524,14 @@
     "market": "코스닥",
     "type": "신규상장",
     "apply_date": "2026-11-30",
+    "result_date": "",
+    "status": "청구서 접수"
+  },
+  "20260730000081": {
+    "name": "원프레딕트",
+    "market": "코스닥",
+    "type": "신규상장",
+    "apply_date": "2026-12-02",
     "result_date": "",
     "status": "청구서 접수"
   }
